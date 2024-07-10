@@ -81,56 +81,56 @@
     "name": "HM01 Cut",
     "type": "toggle",
     "img": "/images/items/normal_hm.png",
-    "img_mods": "overlay|/images/overlays/1_small.png",
+    "img_mods": "overlay|/images/overlays/1.png",
     "codes": "hm01_cut"
   },
   {
     "name": "HM02 Fly",
     "type": "toggle",
     "img": "/images/items/flying_hm.png",
-    "img_mods": "overlay|/images/overlays/2_small.png",
+    "img_mods": "overlay|/images/overlays/2.png",
     "codes": "hm02_fly"
   },
   {
     "name": "HM03 Surf",
     "type": "toggle",
     "img": "/images/items/water_hm.png",
-    "img_mods": "overlay|/images/overlays/3_small.png",
+    "img_mods": "overlay|/images/overlays/3.png",
     "codes": "hm03_surf"
   },
   {
     "name": "HM04 Strength",
     "type": "toggle",
     "img": "/images/items/normal_hm.png",
-    "img_mods": "overlay|/images/overlays/4_small.png",
+    "img_mods": "overlay|/images/overlays/4.png",
     "codes": "hm04_strength"
   },
   {
     "name": "HM05 Flash",
     "type": "toggle",
     "img": "/images/items/normal_hm.png",
-    "img_mods": "overlay|/images/overlays/5_small.png",
+    "img_mods": "overlay|/images/overlays/5.png",
     "codes": "hm05_flash"
   },
   {
     "name": "HM06 Rock Smash",
     "type": "toggle",
     "img": "/images/items/fighting_hm.png",
-    "img_mods": "overlay|/images/overlays/6_small.png",
+    "img_mods": "overlay|/images/overlays/6.png",
     "codes": "hm06_rock_smash"
   },
   {
     "name": "HM07 Waterfall",
     "type": "toggle",
     "img": "/images/items/water_hm.png",
-    "img_mods": "overlay|/images/overlays/7_small.png",
+    "img_mods": "overlay|/images/overlays/7.png",
     "codes": "hm07_waterfall"
   },
   {
     "name": "HM08 Dive",
     "type": "toggle",
     "img": "/images/items/water_hm.png",
-    "img_mods": "overlay|/images/overlays/8_small.png",
+    "img_mods": "overlay|/images/overlays/8.png",
     "codes": "hm08_dive"
   },
   {
@@ -209,28 +209,28 @@
     "name": "Room 1 Key",
     "type": "toggle",
     "img": "/images/items/room_key.png",
-    "img_mods": "overlay|/images/overlays/1_small.png",
+    "img_mods": "overlay|/images/overlays/1.png",
     "codes": "room_1_key"
   },
   {
     "name": "Room 2 Key",
     "type": "toggle",
     "img": "/images/items/room_key.png",
-    "img_mods": "overlay|/images/overlays/2_small.png",
+    "img_mods": "overlay|/images/overlays/2.png",
     "codes": "room_2_key"
   },
   {
     "name": "Room 4 Key",
     "type": "toggle",
     "img": "/images/items/room_key.png",
-    "img_mods": "overlay|/images/overlays/4_small.png",
+    "img_mods": "overlay|/images/overlays/4.png",
     "codes": "room_4_key"
   },
   {
     "name": "Room 6 Key",
     "type": "toggle",
     "img": "/images/items/room_key.png",
-    "img_mods": "overlay|/images/overlays/6_small.png",
+    "img_mods": "overlay|/images/overlays/6.png",
     "codes": "room_6_key"
   },
   {
