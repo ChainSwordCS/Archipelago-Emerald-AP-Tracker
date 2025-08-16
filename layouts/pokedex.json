@@ -10,7 +10,7 @@
     [
       {
         "type": "itemgrid",
-        "item_margin": "2,2",
+        "item_margin": "0,0",
         "h_alignment": "center",
         "v_alignment": "center",
         "rows":
